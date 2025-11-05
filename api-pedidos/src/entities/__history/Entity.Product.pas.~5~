@@ -1,0 +1,22 @@
+unit Entity.Product;
+
+interface
+
+type
+
+  TMyClass = class(TInterfacedObject, IInterface)
+  strict private
+    {strict private declarations}
+    constructor Create;
+  private
+    { private declarations }
+  protected
+    { protected declarations }
+  public
+    { public declarations }
+    class function New: IInterface;
+  end;
+
+implementation
+
+end.

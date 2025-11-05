@@ -1,0 +1,11 @@
+unit Enum.OrderStatus;
+
+interface
+
+type
+
+  TOrderStatus = (Pending, Accepted, Rejected, Finish)
+
+implementation
+
+end.

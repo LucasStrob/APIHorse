@@ -1,0 +1,7 @@
+unit Contract.Entity.Product;
+
+interface
+
+implementation
+
+end.

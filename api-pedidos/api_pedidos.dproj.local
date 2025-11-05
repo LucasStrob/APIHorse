@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2022/09/19 13:05:51.000.024,=C:\Users\i7 Lucas\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2023/02/08 09:06:23.000.016,=C:\Users\i7 Lucas\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2023/02/08 09:06:23.000.097,=C:\Users\i7 Lucas\Documents\Embarcadero\Studio\Projects\ServerMethodsUnit1.pas</Transaction>
+    <Transaction>2023/02/08 09:06:24.000.610,=C:\Users\i7 Lucas\Documents\Embarcadero\Studio\Projects\ServerContainerUnit1.pas</Transaction>
+    <Transaction>2023/11/24 13:55:16.000.139,=C:\Users\i7 Lucas\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 14:32:40.600,C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\api_pedidos.dproj=C:\Users\i7 Lucas\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2025/11/05 14:34:39.327,=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 14:45:32.897,C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\src\contracts\Contract.Repository.Order.pas=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 14:51:05.319,=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 14:51:46.043,C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\src\contracts\Contract.Entity.Order.pas=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 14:54:25.945,=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 14:54:47.305,C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\src\enums\Enum.OrderStatus.pas=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 14:56:48.517,=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 14:57:03.019,C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\src\contracts\Contract.Entity.Product.pas=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 15:09:44.816,=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 15:10:18.966,C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\src\contracts\Contract.Service.Order.pas=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 15:14:51.936,=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 15:15:32.355,C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\src\repositories\Repository.Order.pas=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 15:15:37.226,=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 15:19:43.863,C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\src\entities\Entity.Order.pas=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 15:19:50.277,=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+    <Transaction>2025/11/05 15:20:02.224,C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\src\entities\Entity.Product.pas=C:\Users\i7 Lucas\Desktop\academia-do-codigo\workshop-api\api-pedidos\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

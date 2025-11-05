@@ -1,0 +1,7 @@
+unit Contract.Service.Order;
+
+interface
+
+implementation
+
+end.

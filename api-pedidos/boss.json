@@ -1,0 +1,9 @@
+{
+	"name": "api-pedidos",
+	"description": "api para receber/enviar os pedidos",
+	"version": "1.0.0",
+	"homepage": "",
+	"mainsrc": "./src",
+	"projects": [],
+	"dependencies": {}
+}
